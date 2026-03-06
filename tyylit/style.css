@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0px;
+  height: 100vh;
+  background: linear-gradient(rgb(232, 118, 118), rgb(84, 197, 84));
+}
+
+
+#startBtn {
+  padding: 12px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #c6ebb6;
+  border: 2px solid #737070;
+  font-weight: bold;
+}
+
+#box {
+  margin: 20px auto;
+  width: min(500px, 90%);
+  height: 200px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #737070;
+  background: #eee;
+  user-select: none;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+////////responsiivisuus//////////
+
+@media (min-width: 600px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  #box {
+    height: 180px;
+    font-size: 18px;
+  }
+
+  #startBtn {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+
+  h1 {
+    font-size: 36px;
+  }
+
+  #box {
+    max-width: 500px;
+    height: 220px;
+    font-size: 20px;
+  }
+
+  #startBtn {
+    font-size: 18px;
+  }
+}
